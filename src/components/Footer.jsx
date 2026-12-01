@@ -2,9 +2,9 @@ import React from "react"
 
 const Footer = () => {
   return (
-    <Footer>
-      <p>Created by JV Simplified. Powered by OMDBapi.</p>
-    </Footer>
+     <footer>
+        <p>Created by JV Simplified. Powered by OMDBapi.</p>
+     </footer>
   )
 };
 

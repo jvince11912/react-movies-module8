@@ -442,6 +442,7 @@ footer {
 .movie-details__detail--skeleton {
   border-bottom: 1px solid #e0e0e0;
   padding-bottom: 15px;
+ 
 }
 
 .movie-details__detail--skeleton:last-child {
@@ -454,6 +455,7 @@ footer {
   margin: 0 0 8px 0;
   width: 30%;
   border-radius: 4px;
+  
 }
 
 .movie-details__detail-text--skeleton {

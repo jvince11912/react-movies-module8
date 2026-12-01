@@ -1,6 +1,6 @@
 import React, {useEffect, useState} from "react"
 import axios from 'axios'
-import {useNavigate, useLocation } from "react-router-dom";
+import {useNavigate, useLocation, Link } from "react-router-dom";
 
 
 const API_KEY = import.meta.env.VITE_OMDB_API_KEY
@@ -43,20 +43,22 @@ const Nav = ({setSearchData, setLoading}) => {
     return (
        <nav className="nav">
             <div className="logo">
-                <img
-                src="./assets/fes-logo.png"
-                alt=""
-                className="logo__img"
-                width="50px"
-                />
-                <div className="logo__title"><span>Simplified</span> Flix</div>
+                <Link to="/" className="logo">
+                    <img
+                    src="/assets/fes-logo.png"
+                    alt=""
+                    className="logo__img"
+                    width="50px"
+                    />
+                    <div className="logo__title"><span>Simplified</span> Flix</div>
+                </Link>
             </div>
             <form action={handleSubmit} className="search-form" id="searchForm" name ="searchForm">
                 <div className="search-form__group">
                     <input                        
                         className="search-form__input"
                         type="text"
-                        id="searchInput"
+                        id="searchInput" name="searchInput"
                         placeholder="Search movies..."
                         required
                     />
