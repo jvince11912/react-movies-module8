@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from "react"
 import axios from 'axios'
 import {useNavigate, useLocation, Link } from "react-router-dom";
-
+import logo from "../assets/fes-logo.png";
 
 const API_KEY = import.meta.env.VITE_OMDB_API_KEY
 
@@ -45,7 +45,7 @@ const Nav = ({setSearchData, setLoading}) => {
             <div className="logo">
                 <Link to="/" className="logo">
                     <img
-                    src="/assets/fes-logo.png"
+                    src={logo}
                     alt=""
                     className="logo__img"
                     width="50px"
